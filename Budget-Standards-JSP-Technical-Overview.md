@@ -1,8 +1,3 @@
-## Screen View
-
-<img width="943" alt="image" src="https://github.com/user-attachments/assets/5fedcb66-aa9e-48a1-864e-39a7247021e7" />
-
-
 ## Filter Container Structure
 
 This creates a Bootstrap card layout containing the filter options.
